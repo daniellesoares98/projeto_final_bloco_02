@@ -1,14 +1,12 @@
-# 💊 Farmácia API
+# 💊 Farmácia | API REST
 
-Projeto desenvolvido durante o Bootcamp Java Full Stack da Generation Brasil.
+API REST de uma farmácia desenvolvida individualmente como **Performance Goal do Bloco 02** durante o Bootcamp Java Full Stack da Generation Brasil.
 
-# 💊 Farmácia API
+O projeto representa a etapa de Back-end da aplicação Farmácia e foi desenvolvido utilizando **Java, Spring Boot e MySQL**, com implementação de operações CRUD e relacionamento entre entidades.
 
-Projeto desenvolvido durante o Bootcamp **Java Full Stack da Generation Brasil**.
+Posteriormente, durante o Bloco 03 do bootcamp, o projeto recebeu uma interface desenvolvida com **React e TypeScript**, permitindo aplicar na prática a integração entre Front-end e Back-end.
 
-A aplicação consiste em um sistema de comércio eletrônico (e-commerce) para uma farmácia, desenvolvido utilizando **Spring Boot**, com persistência de dados em banco MySQL e implementação de operações CRUD.
-
-O projeto tem como objetivo aplicar conceitos de desenvolvimento de APIs REST, organização em camadas, persistência de dados com JPA/Hibernate e relacionamento entre entidades.
+O objetivo desta etapa foi colocar em prática conceitos relacionados ao desenvolvimento de APIs REST, organização em camadas, persistência de dados com JPA e relacionamento entre entidades.
 
 ---
 
@@ -173,6 +171,21 @@ main
 └── 03_CRUD_Produto_Relacionamento
 ```
 
+## 🔗 Continuação no Front-end
+
+Após o desenvolvimento desta API durante o Bloco 02, o projeto Farmácia continuou sendo desenvolvido durante o módulo de Front-end do bootcamp.
+
+A interface foi construída utilizando **React e TypeScript** e realiza a integração com a API desenvolvida nesta etapa.
+
+### Fluxo da aplicação
+
+`React + TypeScript` → `Axios` → `API REST` → `Java + Spring Boot` → `MySQL`
+
+### Repositório Front-end
+
+`projeto_final_bloco_03`
+
+Interface da Farmácia desenvolvida durante o Bloco 03 do Bootcamp Java Full Stack da Generation Brasil.
 ---
 
 ## 👩‍💻 Desenvolvido por
